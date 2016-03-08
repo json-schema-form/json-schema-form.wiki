@@ -37,7 +37,6 @@ Documentation
 1. [Events](#events)
 1. [Manual field insertion](#manual-field-insertion)
 1. [Deprecated fields](#deprecated-fields)
-1. [Extending Schema Form](extending.md)
 
 Global Options
 --------------
