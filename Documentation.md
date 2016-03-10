@@ -39,6 +39,9 @@ If you are new to the format, please first read the [[introduction to the format
 
 Global Options
 --------------
+
+*This section still contains angular-specific information*
+
 Schema Form also have two options you can set globally via the `sf-options`
 attribute which should be placed along side `sf-schema`.
 
@@ -71,6 +74,8 @@ Ex.
 
 Validation Messages
 -------------------
+
+*This section still contains angular-specific information*
 
 We use [tv4](https://github.com/geraintluff/tv4) to validate the form and all of the
 validation messages match up [tv4 error codes](https://github.com/geraintluff/tv4/blob/master/source/api.js).
