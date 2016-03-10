@@ -1,6 +1,6 @@
 
 1. [Roles](#roles)
-2. [Rules](#rules)
+2. [House Rules](#house-rules)
 3. [Responsibilities](#responsibilities)
 
 #Roles
