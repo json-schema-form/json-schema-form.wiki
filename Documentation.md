@@ -1,8 +1,7 @@
+This is the reference documentation for the json-schema-form format.
+If you are new to the format, please first read the [[introduction|introduction to the format]] first.
 
-
-Documentation
-=============
-
+#Contents
 1. [Global Options](#global-options)
 1. [Validation Messages](#validation-messages)
 1. [Custom Validation](#custom-validation)
