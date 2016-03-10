@@ -36,6 +36,6 @@ There you can select different example combinations and edit and validate both t
 
 You select an port and look in the documentation for it on usage and implementation.
 
-After you got that going, you will probably want to head over to the [[documentation|format reference documentation]] to figure out how you generate the interface you want.
+After you got that going, you will probably want to head over to the [[Documentation|format reference documentation]] to figure out how you generate the interface you want.
 
 It is then possible that you want to style and customize even further and also use some of the add-ons. And then you will head back to the documentation of the chosen implementation. With regards to add-ons, for example, angular-schema-form has been around longest and [have quite the list by now](http://schemaform.io/#third-party-addons), but the [[other ports|ports]] will likely amass some as well, given time. 
