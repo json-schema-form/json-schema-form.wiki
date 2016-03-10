@@ -41,13 +41,13 @@ There are usually some rules on how the documentation should look, use proper en
 
 
 #Responsibilities
-These are the responsibilities and roles for each repository.
+These are the responsibilities and roles for each repository and platform within the json-schema-form organisation.
 
 ## angular-schema-form
 
 Core development of Angular Schema Form  
-Lead: David Jensen  
-Maintainers:  Marcel Bennett, Vicary Archangel
+Lead: [David Jensen](https://github.com/davidlgj)  
+Maintainers: [Marcel Bennett](https://github.com/Anthrophic), [Vicary Archangel](https://github.com/vicary)  
 
 Note: This includes Travis-CI
 
@@ -56,45 +56,45 @@ Note: This includes Travis-CI
 
 Development of the bootstrap decorator.
 
-Lead: David Jensen  
-Maintainers:  Vicary Archangel  
+Lead: [David Jensen](https://github.com/davidlgj)  
+Maintainers: [Vicary Archangel](https://github.com/vicary)   
 
 ## angular-schema-form-material
 
 Development of the material decorator.
 
-Lead: Marcel Bennett  
-Maintainers:  Dennis Larsson  
+Lead:   [Marcel Bennett](https://github.com/Anthrophic)   
+Maintainers:  [Dennis Larsson](https://github.com/DennisHalmstad)
  
 ## angular-schema-form-add-ons
 
 Documentation, examples and guides for add-on development
 
-Lead: Nicklas Börjesson  
-Maintainers:  Simon Korn  
+Lead: [Nicklas Börjesson](https://github.com/nicklasb) 
+Maintainers: [Simon Korn](https://github.com/kornosaurus)
 	
 ## generator-angular-schema-form-add-on
 
 Development of the yeoman add-on generator
 
-Lead: Simon Korn  
-Maintainers:  Nicklas Börjesson
+Lead: [Simon Korn](https://github.com/kornosaurus)
+Maintainers:  [Nicklas Börjesson](https://github.com/nicklasb) 
   
 ## angular-schema-form demo gist  
 
 Development of the angular schema form demo.
 
-Lead: Marcel Bennett
+Lead: [Marcel Bennett](https://github.com/Anthrophic)
 Maintainers:
 
 ## schemaform.io
 
 The ASF home page.
-Lead: Vicary Archangel  
-Maintainers: Marcel Bennett  
+Lead: [Vicary Archangel](https://github.com/vicary)  
+Maintainers: [Marcel Bennett](https://github.com/Anthrophic)
 
 ## jsonschemaform.org
 The home page for the json-schema-form organisation.
 
 Lead: Nicklas Börjesson  
-Maintainers: Vicary Archangel ,  Pontus Espe
+Maintainers: [Vicary Archangel](https://github.com/vicary) , [Pontus Espe](https://github.com/pontusespe)
