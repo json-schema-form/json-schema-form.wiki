@@ -24,4 +24,12 @@ Well, the combination is the thing:
 
 3. It is possible to *really* minimize development times by creating a shared resource of schemas and input forms that everyone may similar to [schema.org](https://schema.org/). There templates and forms that are regulated by standards may be maintained. A project to create such a resource for json-schema-form is on the way.
 
+# How does it look?
+
+Well, why not try it yourself. A great resource for that is the demo pages for one of the implementations:
+* angular-schema-form (bootstrap): http://schemaform.io/examples/bootstrap-example.html
+* react-schema-form (in beta, material): http://networknt.github.io/react-schema-form/
+
+There you can select different example combinations and edit and validate both the schema, the form and the model (the data).
+
 For more information, please check out the [[documentation|Documentation]] for the standard and its [[ports|Ports]].
