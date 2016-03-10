@@ -51,6 +51,17 @@ Maintainers: [Marcel Bennett](https://github.com/Anthropic), [Vicary Archangel](
 
 Note: This includes Travis-CI
 
+## laravel-schema-form
+
+Core development of Laravel Schema Form  
+Lead: [Raphael Owino](https://github.com/rowino)    
+Maintainers:   
+
+## json-schema-builder
+
+Development of the JSON schema builder
+Lead: [Raphael Owino](https://github.com/rowino)    
+Maintainers: 
 
 ## angular-schema-form-bootstrap
 
