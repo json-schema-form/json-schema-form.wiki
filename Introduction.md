@@ -32,4 +32,10 @@ Well, why not try it yourself. A great resource for that is the demo pages for o
 
 There you can select different example combinations and edit and validate both the schema, the form and the model (the data).
 
-For more information, please check out the [[documentation|Documentation]] for the standard and its [[ports|Ports]].
+# Ok, you got me, what now?
+
+You select an implementation, and look in the documentation for that on how to use and initialise it.
+
+After you got that going, you will probably want to head over to the [[documentation|format reference documentation]] to figure out how you generate the interface you want.
+
+It is then possible that you want to style and customize even further and also use some of the add-ons. And then you will head back to the documentation of the chosen implementation. With regards to add-ons, for example, angular-schema-form has been around longest and [have quite the list by now](http://schemaform.io/#third-party-addons), but the [[other ports|ports]] will likely amass some as well, given time. 
