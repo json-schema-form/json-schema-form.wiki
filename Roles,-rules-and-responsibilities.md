@@ -1,3 +1,8 @@
+
+1. [Global Options](#roles)
+2. [Validation Messages](#rules)
+3. [Custom Validation](#responsibilities)
+
 # Roles
 
 ##Lead
