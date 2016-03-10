@@ -34,7 +34,7 @@ There you can select different example combinations and edit and validate both t
 
 # Ok, you got me, what now?
 
-You select an implementation, and look in the documentation for that on how to use and initialise it.
+You select an port and look in the documentation for it on usage and implementation.
 
 After you got that going, you will probably want to head over to the [[documentation|format reference documentation]] to figure out how you generate the interface you want.
 
