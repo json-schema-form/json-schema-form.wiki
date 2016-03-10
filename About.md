@@ -13,7 +13,7 @@ The bet is that JSON schema covers sufficient ground to handle most use cases. B
 
 Well, the combination is the thing:
 
-1. In json-schema-form, the form definition is used to define the user interface shown when a user interacts with the data model. This is the last degree of decoupling the data structures from the application logic.
+1. In json-schema-form concept, the form definition is used to define the user interface shown when a user interacts with the data model. This is the last degree of decoupling the data structures from the application logic.
 
 2. If an application have multiple interfaces, the same UI definitions may be used in several places. It can be in a web application(angular-schema-form, react-schema-form) but also server side or in desktop application (planned ports delphi-schema-form and laravel-schema-form).
 
