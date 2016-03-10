@@ -1,6 +1,6 @@
 JSON Schema Form is a concept where JSON Schema and a form format is used to define user interfaces.
 
-To understand why it is so great, we need to break things down and understand why its parts are.
+To understand why **it is so great**, we need to break things down and understand why its parts are.
 
 # What is great with JSON Schema?
 
