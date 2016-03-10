@@ -15,9 +15,9 @@ Should produce a roadmap for the project
 Maintainer is a repository role.
 
 Responsibilities/mandate:
-Have commit rights to the project repository
-Helps out resolving issues
-Can make decisions on minor non-breaking changes
+Have commit rights to the project repository.   
+Helps out resolving issues.  
+Can make decisions on minor non-breaking changes  
 Maintain category tags on issues so time-short people can find issues worth looking at easily 
 
 ## Member
