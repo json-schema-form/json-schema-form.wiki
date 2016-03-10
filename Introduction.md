@@ -1,6 +1,8 @@
-JSON Schema Form is a concept where JSON Schema and a form format is used to define user interfaces.
+JSON Schema Form(JSF) is a concept where JSON Schema and a form format is combined to define user interfaces.
+The JSF standard defines the common components and interactions that all user interfaces share, like buttons, selectors and so forth. 
+Therefore, it does not include things like styling, initialisation and other implementation-dependent things.
 
-To understand why **it is so great**, we need to break things down and understand why its parts are.
+To understand why **it is so great**, we need to break things down and understand why its parts are great. And why combining them is even greater.
 
 # What is great with JSON Schema?
 
