@@ -19,4 +19,4 @@ Well, the combination is the thing:
 
 3. It is possible to *really* minimize development times by creating a shared resource of schemas and input forms that everyone may similar to [schema.org](https://schema.org/). There templates and forms that are regulated by standards may be maintained. A project to create such a resource for json-schema-form is on the way.
 
-For more information, please check out the [[documentation|Documentation] for the standard and its [[ports|Ports]].
+For more information, please check out the [[documentation|Documentation]] for the standard and its [[ports|Ports]].
