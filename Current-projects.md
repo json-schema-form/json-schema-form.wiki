@@ -135,14 +135,6 @@ Discussion: [#json-schema-form-projects](https://gitter.im/angular-schema-form/a
 Users have requested a compatibility chart for Angular schema form.
 It is proposed that this is placed in the wiki, see issue 19 for details: json-schema-form/angular-schema-form#19 
 
-# Current projects
-Lead: [Nicklas Börjesson](https://github.com/nicklasb)  
-Member: ?   
-Discussion: [#json-schema-form-projects](https://gitter.im/json-schema-form/json-schema-form-projects)  
-
-It is proposed that there be a list on current development projects on the ASF wiki(*Of, $ref, Angular 2.0, Compatibility Chart), where project details are defined. This for showing what is going on, but also for having a central spot where to store relevant links and specifications.
-*This actual article is the result of that project.*
-
 # UMD support/module loader and repositories
 Lead: [Nicklas Börjesson](https://github.com/nicklasb)  
 Members: [David Jensen](https://github.com/davidlgj)     
