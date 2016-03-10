@@ -91,14 +91,14 @@ A donation account for donations from grateful users has been proposed. Also as 
 # PR templates
 Lead: [Lukas Eipert](https://github.com/leipert)  
 Members: ?    
-Discussion: [#json-schema-form-projects](https://gitter.im/angular-schema-form/angular-schema-form-projects) 
+Discussion: [#angular-schema-form-projects](https://gitter.im/angular-schema-form/angular-schema-form-projects) 
 
 It has been proposed that ASF uses PR templates https://github.com/blog/2111-issue-and-pull-request-templates which "force" the users to upload their schemas to gists/whatever?
 
 # *Of implementation
 Lead: [Chase Sterling](https://github.com/gazpachoking)  
 Members: [David Jensen](https://github.com/davidlgj)    
-Discussion: [#json-schema-form-projects](https://gitter.im/angular-schema-form/angular-schema-form-projects) 
+Discussion: [#angular-schema-form-projects](https://gitter.im/angular-schema-form/angular-schema-form-projects) 
 
 The oneOf, anyOf and allOf schema concepts needs to be implemented in ASF. 
 
@@ -114,14 +114,14 @@ some discussion here json-schema-form/angular-schema-form#505
 # Local $ref implementation
 Lead: [Marcel Bennett](https://gitter.im/Anthropic)  
 Members:   
-Discussion: [#json-schema-form-projects](https://gitter.im/angular-schema-form/angular-schema-form-projects) 
+Discussion: [#angular-schema-form-projects](https://gitter.im/angular-schema-form/angular-schema-form-projects) 
 
 Local JSON Schema refs needs to be implemented for ASF, and this project aims to provide that.
 
 # Code style
 Lead: [Marcel Bennett](https://gitter.im/Anthropic)  
 Member: [David Jensen](https://github.com/davidlgj)    
-Discussion: [#json-schema-form-projects](https://gitter.im/angular-schema-form/angular-schema-form-projects) 
+Discussion: [#angular-schema-form-projects](https://gitter.im/angular-schema-form/angular-schema-form-projects) 
 
 There should be an official code style settled for ASF.
 Perhaps something like the jscs file in the in the bootstrap Material repo, as it is following the style guide in: https://github.com/johnpapa/angular-styleguide
@@ -130,7 +130,7 @@ Perhaps something like the jscs file in the in the bootstrap Material repo, as i
 # Compatibility chart
 Lead: ?  
 Member: ?  
-Discussion: [#json-schema-form-projects](https://gitter.im/angular-schema-form/angular-schema-form-projects)  
+Discussion: [#angular-schema-form-projects](https://gitter.im/angular-schema-form/angular-schema-form-projects)  
 
 Users have requested a compatibility chart for Angular schema form.
 It is proposed that this is placed in the wiki, see issue 19 for details: json-schema-form/angular-schema-form#19 
@@ -138,7 +138,7 @@ It is proposed that this is placed in the wiki, see issue 19 for details: json-s
 # UMD support/module loader and repositories
 Lead: [Nicklas Börjesson](https://github.com/nicklasb)  
 Members: [David Jensen](https://github.com/davidlgj)     
-Discussion: [#json-schema-form-projects](https://gitter.im/angular-schema-form/angular-schema-form-projects)  
+Discussion: [#angular-schema-form-projects](https://gitter.im/angular-schema-form/angular-schema-form-projects)  
 
 ASF already has support for some module loaders, however, there are some issues that may not be resolved, a project is therefore proposed that fully implements that so that all module frameworks (RequireJS, Browserify and SystemJS/JSPM) can easily use ASF. Also ASF needs to be properly registered in JSPM.
 
@@ -146,7 +146,7 @@ ASF already has support for some module loaders, however, there are some issues 
 # Breaking out common core functionality
 Lead: [David Jensen](https://github.com/davidlgj)  
 Members: Marcel J Bennett, Steve Hu, Raphael Owino, [Nicklas Börjesson](https://github.com/nicklasb)  
-Discussion: [#json-schema-form-projects](https://gitter.im/angular-schema-form/angular-schema-form-projects)
+Discussion: [#angular-schema-form-projects](https://gitter.im/angular-schema-form/angular-schema-form-projects)
  
 It is proposed that the core functionality of ASF is broken out into its own repository and into a plain vanilla ES6 modules to not be dependent on any frameworks. This would make it far easier to port ASF to other frameworks and other versions of frameworks, like Angular 2.
 
@@ -165,13 +165,14 @@ There is a tentative start posted at: https://github.com/json-schema-form/standa
 # Make decorators dynamic
 Lead: [Marcel Bennett](https://gitter.im/Anthropic)  
 Members:  
-Discussion: [#json-schema-form-projects](https://gitter.im/angular-schema-form/angular-schema-form-projects)
+Discussion: [#angular-schema-form-projects](https://gitter.im/angular-schema-form/angular-schema-form-projects)
 
 To enable the schema for builder and other workflows to dynamically change the decorator, they will need to be dynamically changeable.
 
 # Generalize handling of validation responses
 Lead: [Marcel Bennett](https://gitter.im/Anthropic)  
 Members:     
+Discussion: [#angular-schema-form-projects](https://gitter.im/angular-schema-form/angular-schema-form-projects)
 
 Currently, the handling of validation results is TV4-specific and in need of an overhaul to allow for other validators to be used.
 
@@ -179,11 +180,13 @@ Currently, the handling of validation results is TV4-specific and in need of an 
 # Typescript definition
 Lead: [Nicklas Börjesson](https://github.com/nicklasb)    
 Members:    
+Discussion: [#angular-schema-form-projects](https://gitter.im/angular-schema-form/angular-schema-form-projects)
 
 To be able to smoothly use all aspects of ASF in a typescript application, there has been requests of a Typescript definition: https://github.com/json-schema-form/angular-schema-form/issues/648
 
 # Remove local decorator
 Lead: [David Jensen](https://github.com/davidlgj)    
 Members:   
+Discussion: [#angular-schema-form-projects](https://gitter.im/angular-schema-form/angular-schema-form-projects)
 
 Currently, an ASF implementation may still use an internal decorator. This should not be possible in 1.0
