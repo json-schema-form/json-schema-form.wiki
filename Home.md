@@ -1,4 +1,4 @@
-## Welcome the JSON Schema Form wiki!
+## Welcome to the JSON Schema Form wiki!
 
 This wiki contains information about the JSON Schema Form organisation.
 
