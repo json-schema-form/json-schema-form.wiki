@@ -5,9 +5,9 @@ This wiki contains information about the JSON Schema Form organisation.
 ##[[What is json schema form?|About]]
 Information on the schema form standard and the organisation.
 
-##[[What does it do?|Current-projects]]
+##[[What does the project do?|Current-projects]]
 A list of the currently active projects.
 
-##[[What have it done?|Past-projects]]
+##[[What has it done?|Past-projects]]
 A list of the past projects.
 
