@@ -70,21 +70,21 @@ Maintainers:  [Dennis Larsson](https://github.com/DennisHalmstad)
 
 Documentation, examples and guides for add-on development
 
-Lead: [Nicklas Börjesson](https://github.com/nicklasb) 
+Lead: [Nicklas Börjesson](https://github.com/nicklasb)  
 Maintainers: [Simon Korn](https://github.com/kornosaurus)
 	
 ## generator-angular-schema-form-add-on
 
 Development of the yeoman add-on generator
 
-Lead: [Simon Korn](https://github.com/kornosaurus)
+Lead: [Simon Korn](https://github.com/kornosaurus)  
 Maintainers:  [Nicklas Börjesson](https://github.com/nicklasb) 
   
 ## angular-schema-form demo gist  
 
 Development of the angular schema form demo.
 
-Lead: [Marcel Bennett](https://github.com/Anthrophic)
+Lead: [Marcel Bennett](https://github.com/Anthrophic)  
 Maintainers:
 
 ## schemaform.io
