@@ -1,5 +1,5 @@
 This is the reference documentation for the json-schema-form format.
-If you are new to the format, please first read the [[introduction|introduction to the format]] first.
+If you are new to the format, please first read the [[introduction to the format|Introduction]] first.
 
 #Contents
 1. [Global Options](#global-options)
