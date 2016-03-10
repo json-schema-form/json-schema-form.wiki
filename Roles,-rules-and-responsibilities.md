@@ -60,6 +60,7 @@ Maintainers:
 ## json-schema-builder
 
 Development of the JSON schema builder
+
 Lead: [Raphael Owino](https://github.com/rowino)    
 Maintainers: 
 
