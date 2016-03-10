@@ -17,11 +17,7 @@ Maintain category tags on issues so time-short people can find issues worth look
 
 ## Member
 
-Is a general project role.  
-For wikis and other collaborations.  
-Have edit rights.  
-
-
+Member is a general project role, for general collaboration.    
 
 
 # House rules
