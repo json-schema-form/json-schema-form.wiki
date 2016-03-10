@@ -1,6 +1,6 @@
 JSON Schema Form(JSF) is a concept where JSON Schema and a form format is combined to define user interfaces.
 
-The JSF standard defines the common components and interactions that all user interfaces share, like buttons, selectors and so forth. It does not include things like styling, initialisation and other implementation-dependent things.
+The JSF standard defines the common components and interactions that all user interfaces share, like buttons, selectors and so forth. It does not include things like styling, initialisation and other implementation-dependent things. 
 
 To understand why **it is so great**, we need to break things down and understand why its parts are great. And why combining them is even greater.
 
@@ -39,3 +39,7 @@ You select an port and look in the documentation for it on usage and implementat
 After you got that going, you will probably want to head over to the [[format reference documentation|Documentation]] to figure out how you generate the interface you want.
 
 It is then possible that you want to style and customize even further and also use some of the add-ons. And then you will head back to the documentation of the chosen implementation. With regards to add-ons, for example, angular-schema-form has been around longest and [have quite the list by now](http://schemaform.io/#third-party-addons), but the [[other ports|ports]] will likely amass some as well, given time. 
+
+# The organisation
+
+The JSON Schema form organisation is [[running several projects|Current-projects]] associated with the standard and its implementation.
