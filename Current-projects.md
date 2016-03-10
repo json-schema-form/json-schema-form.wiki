@@ -1,4 +1,4 @@
-These are the active projects of the JSON Schema form organisation, these include organisational and development-related projects for all the ports that cooperate within it.
+These are the current active projects of the JSON Schema form organisation, these include organisational and development-related projects for all the ports that cooperate within it.
 
 If you are interested in collaborating as a part of this fantastic project, you are very welcome to do so, please tell us in the discussions:
 
