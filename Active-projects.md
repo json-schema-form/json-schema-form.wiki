@@ -1,4 +1,3 @@
-
 These are the active projects of the JSON Schema form organisation:
 
 # Standard format
@@ -6,11 +5,10 @@ Lead: David Jensen
 Maintainers: Nicklas Börjesson, Marcel Bennett  
 Discussion: [#json-schema-form-projects](https://gitter.im/json-schema-form/json-schema-form-projects)  
 
-
 It is proposed that a standard is created, a common json-schema-form-format under the umbrella of the json-schema-form organisation.
 
 ##Content
-The standard should have the current non-platform/framework dependent  parts of the ASF form format. Broadly speaking, this means the current ASF format minus the styling and initialisation parameters. Those are highly likely to differ on other platforms, and can also be considered to be out of scope of a portable input form definition.
+The standard should include only the non-platform/framework dependent  parts of the ASF form format. Broadly speaking, this means the current ASF format minus the styling and initialisation parameters. Those are highly likely to differ on other platforms, and can therefore be considered to be out of scope of a portable input form definition.
 
 ##Purpose
 Having a common standard makes it far easier to port the format to different platforms (it adds a known scope to the project). It can also move json-schema-form closer to being a common format for defining data formats and inputs that can be used over several platforms and over an entire organization. And multiple organizations.
@@ -60,14 +58,14 @@ Is is also proposed that this as it is more general and won't be as version-spec
 It would make it far easier to contribute, collaborate, and wouldn't have to pollute the regular flow of development with copious amounts of PRs to some development.md-file.
 
 
-#ASF github front page
+# Angular schema form github front page
 Lead: Nicklas Börjesson  
 Members: 
 Discussion: [#json-schema-form-projects](https://gitter.im/angular-schema-form/angular-schema-form-projects) 
 
-With regards to how the main readme of ASF in general looks, it is proposed that it needs some restructuring. It should be modeled more to anticipate the needs of the visitor. 
+With regards to how the main readme.md of ASF in general looks, it is proposed that it needs some restructuring. It should be modeled more to anticipate the needs of the visitor. 
 
-In ASFDS, it is laid out like this:  
+As an idea, in angular-schema-form-angular-select, it is laid out like this:  
 * A short presentation (new visitors)
 * Tree of features (interested new visitors)
 * A link and description to the example(more interested new visitors)
