@@ -1,5 +1,11 @@
 These are the ports implementing the JSON Schema form concept:
 
+# angular-schema-form
+
+A port for the AngularJS framework. Stable.  
+Lead: [David Jensen](https://github.com/Davidlgj)  
+Maintainers: [Marcel Bennett](https://github.com/Anthrophic) , [Vicary Archangel](https://github.com/vicary)
+
 # react-schema-form
 
 A port for the ReactJS framework. Under development.
