@@ -47,7 +47,7 @@ These are the responsibilities and roles for each repository and platform within
 
 Core development of Angular Schema Form  
 Lead: [David Jensen](https://github.com/davidlgj)  
-Maintainers: [Marcel Bennett](https://github.com/Anthrophic), [Vicary Archangel](https://github.com/vicary)  
+Maintainers: [Marcel Bennett](https://github.com/Anthropic), [Vicary Archangel](https://github.com/vicary)  
 
 Note: This includes Travis-CI
 
@@ -63,7 +63,7 @@ Maintainers: [Vicary Archangel](https://github.com/vicary)
 
 Development of the material decorator.
 
-Lead:   [Marcel Bennett](https://github.com/Anthrophic)   
+Lead:   [Marcel Bennett](https://github.com/Anthropic)   
 Maintainers:  [Dennis Larsson](https://github.com/DennisHalmstad)
  
 ## angular-schema-form-add-ons
@@ -84,14 +84,14 @@ Maintainers:  [Nicklas Börjesson](https://github.com/nicklasb)
 
 Development of the angular schema form demo.
 
-Lead: [Marcel Bennett](https://github.com/Anthrophic)  
+Lead: [Marcel Bennett](https://github.com/Anthropic)  
 Maintainers:
 
 ## schemaform.io
 
 The ASF home page.
 Lead: [Vicary Archangel](https://github.com/vicary)  
-Maintainers: [Marcel Bennett](https://github.com/Anthrophic)
+Maintainers: [Marcel Bennett](https://github.com/Anthropic)
 
 ## jsonschemaform.org
 The home page for the json-schema-form organisation.
