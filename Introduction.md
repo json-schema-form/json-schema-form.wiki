@@ -6,10 +6,12 @@ To understand why **it is so great**, we need to break things down and understan
 
 # What is great with JSON Schema?
 
-JSON Schema is used for basically the same reasons as XML schema, to define a data structure and its validation rules. This is very useful in organisations where you want to ensure that data looks the same everywhere. But it is also useful inside applications for the same reasons, it allows for a decoupling of the data structures. At least to a degree. That degree is what JSON Schema form is about.
+JSON Schema is used for basically the same reasons as XML schema, to define a data structure and its validation rules. This is very useful in organisations where you want to ensure that data looks the same everywhere and to make sure that incoming and outgoing data adheres to these rules. 
+But it is also useful inside applications for the different reasons, one is that it allows for a decoupling of the data structures. At least to a degree. Increasing that degree is what JSON Schema form is about.
  
-And to compared with XML Schema, while JSON Schema has fewer features, it is far easier to understand, use and implement.
-The bet is that JSON schema covers sufficient ground to handle most use cases. But yes, for very advanced use, like the Solvency II insurance reporting framework, XML Schema is the better choice.
+Compared with XML Schema, while JSON Schema has fewer features, it is far easier to understand, use and implement.
+The bet with JSON Schema is that covers sufficient ground to handle most use cases. But yes, for very advanced use, like huge XBRL taxonomies for stuff like the [Solvency II insurance reporting framework](http://www.eurofiling.info/solvencyII/), XML Schema is the better choice.
+
 
 # So what is great with adding a form definition format?
 
