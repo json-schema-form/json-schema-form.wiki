@@ -61,7 +61,7 @@ Development of the material decorator.
 Lead: Marcel Bennett  
 Maintainers:  Dennis Larsson  
  
-# angular-schema-form-add-ons
+## angular-schema-form-add-ons
 
 Documentation, examples and guides for add-on development
 
