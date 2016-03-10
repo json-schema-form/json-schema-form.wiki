@@ -5,7 +5,7 @@ These are the ports implementing the JSON Schema form concept:
 A port for the ReactJS framework. Under development.
 
 Lead: [Steve Hu](https://github.com/SteveHu)  
-Maintainers: [Nicholas Azar](https://github.com/NicholasAzar  
+Maintainers: [Nicholas Azar](https://github.com/NicholasAzar)
 Repository: https://github.com/networknt/react-schema-form  
 
 # delphi-schema-form
