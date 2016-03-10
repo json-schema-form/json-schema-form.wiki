@@ -1,9 +1,9 @@
 
-1. [Global Options](#roles)
-2. [Validation Messages](#rules)
-3. [Custom Validation](#responsibilities)
+1. [Roles](#roles)
+2. [Rules](#rules)
+3. [Responsibilities](#responsibilities)
 
-# Roles
+#Roles
 
 ##Lead
 
@@ -40,7 +40,7 @@ There are usually some rules on how the documentation should look, use proper en
 
 
 
-# Repository and project responsibilities
+#Responsibilities
 These are the responsibilities and roles for each repository.
 
 ## angular-schema-form
