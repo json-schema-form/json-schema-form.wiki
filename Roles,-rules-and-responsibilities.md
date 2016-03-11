@@ -7,14 +7,14 @@
 
 ##Lead
 
-Responsibilities/mandate:
+Responsibilities/mandate:  
 Has the final say about any major decisions in a project.
 Should produce a roadmap for the project 
 
 ##Maintainer
 Maintainer is a repository role.
 
-Responsibilities/mandate:
+Responsibilities/mandate:  
 Have commit rights to the project repository.   
 Helps out resolving issues.  
 Can make decisions on minor non-breaking changes  
