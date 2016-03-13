@@ -10,7 +10,7 @@ JSON Schema is used for basically the same reasons as XML schema, to define a da
 
 But it is also useful inside applications for the different reasons, one is that it allows for a decoupling of the data structures. At least to a degree. Increasing that degree is what JSON Schema form is about.
  
-The bet with JSON Schema is that covers sufficient ground to handle most use cases. Yes, for very advanced use cases, like huge XBRL taxonomies for stuff like the [Solvency II insurance reporting framework](http://www.eurofiling.info/solvencyII/), XML Schema is the better choice.
+The bet with JSON Schema is that covers sufficient ground to handle most use cases. Yes, for very advanced use cases, like huge XBRL taxonomies for stuff like the [Solvency II insurance reporting framework](https://eiopa.europa.eu/regulation-supervision/insurance/reporting-format), XML Schema is the better choice.
 
 But while JSON Schema has fewer features, it is far easier to understand, use and implement.
 
