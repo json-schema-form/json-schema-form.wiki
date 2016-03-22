@@ -47,7 +47,7 @@ Possibly, some kind of namespace structure should be used. The schema.org hierar
 
 # Documentation for developers
 Lead: [Nicklas Börjesson](https://github.com/nicklasb)   
-Contributors: [Pontus Espe](https://github.com/pontusespe) , [David Jensen](https://github.com/davidlgj)   
+Contributors: [Pontus Espe](https://github.com/pontusespe) , [David Jensen](https://github.com/davidlgj), [Adam Buckley](https://github.com/adamcbuckley)  
 Discussion: [#json-schema-form-projects](https://gitter.im/angular-schema-form/angular-schema-form-projects) 
 
 It is proposed that a documentation is created, aimed at introducing would-be contributors to the ASF code base. It should describe ASFs:
@@ -155,7 +155,7 @@ https://github.com/json-schema-form/angular-schema-form/wiki/Schema-Form-Core
 
 # Create a common documentation
 Lead: [Nicklas Börjesson](https://github.com/nicklasb)  
-Members: [David Jensen](https://github.com/davidlgj)    
+Members: [David Jensen](https://github.com/davidlgj), [Adam Buckley](https://github.com/adamcbuckley) 
 Discussion: [#json-schema-form-projects](https://gitter.im/json-schema-form/json-schema-form-projects)  
 
 It is proposed to create a common documentation with regards to those parts of the documentation that aren’t specific to any implementation, basically that which pertains to the standard. 
