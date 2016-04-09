@@ -1,4 +1,7 @@
-This is the reference documentation for the json-schema-form format.
+This is the reference documentation for the json-schema-form format. 
+
+It is **work in progress** and is being extracted from the functionality of angular-schema-form to make it possible to use by implementations on all platforms. It still has several angular-specific elements that is in the process of being removed.
+
 If you are new to the format, please first read the [[introduction to the format|Introduction]] first.
 
 #Contents
