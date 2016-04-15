@@ -109,7 +109,7 @@ The in-progress stuff is still here, and partially works:
 * https://github.com/json-schema-form/angular-schema-form-bootstrap/tree/feature/anyof-or-bust
 
 A discussion (though the actual code on that PR is older than linked branches) here. 
-some discussion here json-schema-form/angular-schema-form#505
+some [discussion here](https://github.com/json-schema-form/angular-schema-form/pull/505).
 
 # Local $ref implementation
 Lead: [Marcel Bennett](https://gitter.im/Anthropic)  
