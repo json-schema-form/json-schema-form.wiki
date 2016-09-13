@@ -93,6 +93,7 @@ A schema reference in that implementation looks like this:
 If OF, plugins can add namespaces, and `of` is the main namespace. `node` means it is a node in the main entity tree and `user` means it defines the information for a user.
 
 So when I, in the admin interface, want to edit a user, I click the user in the tree, which loads the document from the database:
+
 1. I look for a schemaRef field, sees that it is `ref://of.node.user`
 1. I use that to look in the cache (which is a dict) to load the schema
 
