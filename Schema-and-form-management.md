@@ -40,7 +40,7 @@ The forms become a little more difficult. The reasons for this are:
 * One may want to specify one form for many schemas 
 * It must be easy to name forms and associate them with schemas
 
-So here is one solution. This is how the [Optimal Framework](https://github.com/OptimalBPM/of) does it:
+So here is one solution. This is how the [Optimal Framework](https://github.com/OptimalBPM/of/tree/master/schemas/namespaces/of) does it:
 
 ```
 node/node/default.json
@@ -53,7 +53,7 @@ log/event/default.json
 common/types/default.json
 ```
 
-This way it is easy to associate one or more forms with a schema.
+This way it is easy to [associate one or more forms with a schema](https://github.com/OptimalBPM/of/tree/master/forms/namespaces/of).
 
 The position and name of each file holds two pieces of information:
 * `node/user/` means that the form is associated with the `node/user.json`-schema
@@ -73,10 +73,25 @@ Not done yet.
 
 # Referencing
 
-Another problem is referencing to schemas and forms. According to the standard, just referring to files work, like `file://folder/schema.json', obviously, but at some point one is likely to want to use a more advanced storage model. For example, it is likely that one want to cache schemas and forms in memory for quicker access. 
+Another problem is referencing to schemas and forms. According to the standard, just referring to files work, like `file://folder/schema.json`, obviously, but at some point one is likely to want to use a more advanced storage model. For example, it is likely that one want to cache schemas and forms in memory for quicker access. 
 
-It could them be a good thing to use another method in the URI, something like "ref". Like `ref://folder/schema.json'.
+It could them be a good thing to use another method in the URI, something like "ref". Like `ref://folder/schema.json`.
 
 ## Namespaces
-This section will describe implementing namespaces, and the implementation described is the one fo
-[Optimal Framework](https://github.com/OptimalBPM/of) 
+This section will describe implementing namespaces, and the implementation described is the one for
+[Optimal Framework](https://github.com/OptimalBPM/of). 
+
+A schema reference in that implementation looks like this:
+`ref://of.node.user`
+
+If OF, plugins can add namespaces, and `of` is the main namespace. `node` means it is a node in the main entity tree and `user` means it defines the information for a user.
+
+So when I, in the admin interface, want to edit a user, I click the user in the tree, which loads the document from the database:
+* I look for a schemaRef field, sees that it is `ref://of.node.user`
+* I use that to look in the cache (which is a dict) to load the schema
+
+But I also need the relevant form, which i fetch from the form cache:
+# I know I want to show the "default" form in the UI
+# I know the schemaRef is `ref://of.node.user`
+# I have namespaces loaded as dicts, one for each namespace
+# I load the namespace, and looks in it 
