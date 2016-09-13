@@ -12,18 +12,40 @@ However even if that is not so, for example when the schemas are organisation-wi
 
 The simplest way to store each item is to name each form after what it is, for example:
 
-In
 ```
-user.json
-user_form.json
-client.json
-client_form.json
-car_form.json
+node.json
+nodeUser.json
+nodeUserForm.json
+nodeClient.json
+nodeClientForm.json
+logEvent.json
+logEventForm.json
+commonTypes.json
+````
+Here, the schemas define nodes in a tree (all inheriting from `node.json`), log events and the common types used by all in `commonTypes.json`.
+
+However, when the number or forms increase, it is often start to be really difficult to find good names, and also, it becomes slightly cumbersome to reference, and some other things. 
+
+A common solution is, if we first look at the schemas, is to use a file structure:
+```
+node/node.json
+node/user.json
+node/client.json
+log/event.json
+common/types.json
 ````
 
-However, when the number or forms increase, it is often start to be really difficult to find good names, and also, it becomes slightly cumbersome.
-
-
+The forms become a little more difficult. The reasons for this is:
+* A schema can have several forms
+* One may want to specify some forms for many schemas (
+node/node/default.json
+node/user/default.json
+node/user/sparse.json
+node/user/credentials.json
+node/client/default.json
+node/client/.json
+log/event/default.json
+common/types/default.json
 ## Databases
 
 Not done yet.
