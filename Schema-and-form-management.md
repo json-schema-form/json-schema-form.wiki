@@ -9,7 +9,7 @@ There are basically two ways to store schema files and forms, in files and in da
 ## Files
 A good reason to store structural information in files is that it is easy to distribute and manage using the same mechanisms the rest of the system uses. 
 
-Usually, the schemas and forms are coupled to specific versions of the system, so it is often natural to distribute. 
+Usually, the schemas and forms are coupled to specific versions of the system, so it is often natural to distribute them together
 
 However even if that is not so, for example when the schemas are organisation-wide, a good reason is that one can track them using proper version management.
 
