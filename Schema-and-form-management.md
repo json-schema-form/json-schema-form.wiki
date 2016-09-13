@@ -106,8 +106,9 @@ But I also need the relevant form, which i fetch from the form cache:
 Combined, it looks like this:
 ```
 theData = loadDataFromBackend()
-theSchema = schemaCache['ref://of.node.user']
-theForm = formCache['ref://of.node.user']['default']
+schemaReference = theData['schemaRef'] // schemaReference = 'ref://of.node.user'
+theSchema = schemaCache[schemaReference]
+theForm = formCache[schemaReference]['default']
 ```
 
 And then I have data, a schema and a form and a working UI.
