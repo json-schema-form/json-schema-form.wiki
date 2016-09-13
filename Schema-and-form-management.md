@@ -13,7 +13,7 @@ Usually, the schemas and forms are coupled to specific versions of the system, s
 
 However even if that is not so, for example when the schemas are organisation-wide, a good reason is that one can track them using proper version management.
 
-The simplest way to store each item is to name each form after what it is, for example:
+The simplest way to store each item is to name each schema and form after what it is, for example:
 
 ```
 node.json
