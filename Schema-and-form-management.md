@@ -75,9 +75,12 @@ Not done yet.
 
 Another problem is referencing to schemas and forms. According to the standard, just referring to files work, like `file://folder/schema.json`, obviously, but at some point one is likely to want to use a more advanced storage model. For example, it is likely that one want to cache schemas and forms in memory for quicker access. 
 
+## Namespaces
+
+
 It could them be a good thing to use another method in the URI, something like "ref". Like `ref://folder/schema.json`.
 
-## Namespaces
+
 This section will describe implementing namespaces, and the implementation described is the one for
 [Optimal Framework](https://github.com/OptimalBPM/of). 
 
@@ -87,15 +90,18 @@ A schema reference in that implementation looks like this:
 If OF, plugins can add namespaces, and `of` is the main namespace. `node` means it is a node in the main entity tree and `user` means it defines the information for a user.
 
 So when I, in the admin interface, want to edit a user, I click the user in the tree, which loads the document from the database:
-* I look for a schemaRef field, sees that it is `ref://of.node.user`
-* I use that to look in the cache (which is a dict) to load the schema
+1. I look for a schemaRef field, sees that it is `ref://of.node.user`
+1. I use that to look in the cache (which is a dict) to load the schema
 
 But I also need the relevant form, which i fetch from the form cache:
-# I know I want to show the "default" form in the UI
-# I know the schemaRef is `ref://of.node.user`
-# I have namespaces loaded as dicts, one for each namespace
-# I load the namespace, and looks in it for the "default" form.
+
+1. I know I want to show the "default" form in the UI
+1. I know the schemaRef is `ref://of.node.user`
+1. I have namespaces loaded as dicts, one for each namespace
+1. I load the namespace, and looks in it for the "default" form.
 
 It looks like this:
-`form_cache[`ref://of.node.user`]['default']``
+`form_cache[`ref://of.node.user`]['default']`
+
+And then I have data, a schema and a form and a working UI.
 
