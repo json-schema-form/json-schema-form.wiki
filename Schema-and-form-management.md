@@ -94,4 +94,8 @@ But I also need the relevant form, which i fetch from the form cache:
 # I know I want to show the "default" form in the UI
 # I know the schemaRef is `ref://of.node.user`
 # I have namespaces loaded as dicts, one for each namespace
-# I load the namespace, and looks in it 
+# I load the namespace, and looks in it for the "default" form.
+
+It looks like this:
+`form_cache[`ref://of.node.user`]['default']``
+
