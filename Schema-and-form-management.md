@@ -68,7 +68,7 @@ However, it could be a good idea to always have a `default` form.
 
 Not done yet.
 
-(It is the authors understanding that the "Light" framework uses a database based solution)
+(It is the authors understanding that the ["Light" framework](https://github.com/networknt/light) uses a database based solution)
 
 
 # Referencing
