@@ -100,8 +100,12 @@ But I also need the relevant form, which i fetch from the form cache:
 1. I have namespaces loaded as dicts, one for each namespace
 1. I load the namespace, and looks in it for the "default" form.
 
-It looks like this:
-`form_cache['ref://of.node.user']['default']`
+Combined, it looks like this:
+```
+theData = loadDataFromBackend()
+theSchema = schemaCache['ref://of.node.user']`
+theForm = formCache['ref://of.node.user']['default']`
+```
 
 And then I have data, a schema and a form and a working UI.
 
