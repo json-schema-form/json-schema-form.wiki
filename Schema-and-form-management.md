@@ -30,7 +30,7 @@ Here, the schemas define nodes in a tree (all inheriting from `node.json`), log 
 However, when the number or forms increase, it is often start to be really difficult to find good names, and also, it becomes slightly cumbersome to reference, and some other things. 
 
 A common solution is, if we first look at the schemas, is to use a file structure:
-```
+```files
 node/node.json
 node/user.json
 node/client.json
