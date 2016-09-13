@@ -104,9 +104,9 @@ But I also need the relevant form, which i fetch from the form cache:
 1. I load the namespace, and looks in it for the "default" form.
 
 Combined, it looks like this:
-```
+```javascript
 theData = loadDataFromBackend()
-schemaReference = theData['schemaRef'] // schemaReference = 'ref://of.node.user'
+schemaReference = theData['schemaRef'] # schemaReference = 'ref://of.node.user'
 theSchema = schemaCache[schemaReference]
 theForm = formCache[schemaReference]['default']
 ```
