@@ -33,19 +33,37 @@ node/user.json
 node/client.json
 log/event.json
 common/types.json
-````
+```
 
-The forms become a little more difficult. The reasons for this is:
+The forms become a little more difficult. The reasons for this are:
 * A schema can have several forms
-* One may want to specify some forms for many schemas (
+* One may want to specify one form for many schemas 
+* It must be easy to name forms and associate them with schemas
+
+So here is one solution. This is how the [Optimal Framework](https://github.com/OptimalBPM/of) does it:
+
+```
 node/node/default.json
 node/user/default.json
 node/user/sparse.json
 node/user/credentials.json
 node/client/default.json
-node/client/.json
+node/client/marketing.json
 log/event/default.json
 common/types/default.json
+```
+
+This way it is easy to associate one or more forms with a schema.
+
+The position and name of each file holds two pieces of information:
+* `node/user/` means that the form is associated with the `node/user.json`-schema
+* `default.json` means it is the "default" form. 
+
+So `node/user/sparse.json` means it is the "sparse" form for `node/user.json`-schema.
+It can be called any thing, but in this case "sparse" may for example be just a shallow overview of a user. "full" could be all fields. It is just to name the form, it could be any name. 
+However, it could be a good idea to always have a `default` form.
+
+
 ## Databases
 
 Not done yet.
