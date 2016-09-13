@@ -59,7 +59,7 @@ The position and name of each file holds two pieces of information:
 * `node/user/` means that the form is associated with the `node/user.json`-schema
 * `default.json` means it is the "default" form. 
 
-So `node/user/sparse.json` means it is the "sparse" form for `node/user.json`-schema.
+So `node/user/sparse.json` means it is the "sparse" form for the `node/user.json`-schema.
 It can be called any thing, but in this case "sparse" may for example be just a shallow overview of a user. "full" could be all fields. It is just to name the form, it could be any name. 
 However, it could be a good idea to always have a `default` form.
 
@@ -68,6 +68,15 @@ However, it could be a good idea to always have a `default` form.
 
 Not done yet.
 
+(It is the authors understanding that the "Light" framework uses a database based solution)
 
 
 # Referencing
+
+Another problem is referencing to schemas and forms. According to the standard, just referring to files work, like `file://folder/schema.json', obviously, but at some point one is likely to want to use a more advanced storage model. For example, it is likely that one want to cache schemas and forms in memory for quicker access. 
+
+It could them be a good thing to use another method in the URI, something like "ref". Like `ref://folder/schema.json'.
+
+## Namespaces
+This section will describe implementing namespaces, and the implementation described is the one fo
+[Optimal Framework](https://github.com/OptimalBPM/of) 
