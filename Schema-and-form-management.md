@@ -43,7 +43,7 @@ The forms become a little more difficult. The reasons for this are:
 * One may want to specify one form for many schemas 
 * It must be easy to name forms and associate them with schemas
 
-So here is one solution. This is how the [Optimal Framework](https://github.com/OptimalBPM/of/tree/master/schemas/namespaces/of) does it:
+So here is one solution; this is how the [Optimal Framework](https://github.com/OptimalBPM/of/tree/master/schemas/namespaces/of) does it:
 
 ```
 node/node/default.json
