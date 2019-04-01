@@ -1,1 +1,0 @@
-Should anyone be able to add pages to wiki???
